@@ -4,6 +4,40 @@
 *{box-sizing:border-box}body{margin:0;background:#edf3f5;color:#142a35;font:16px/1.42 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:16px 12px 30px}header{padding:16px 18px;background:#143b4a;color:#fff;border-radius:18px}h1{font-size:clamp(27px,7vw,40px);line-height:1.06;margin:4px 0 8px}p{margin:5px 0}.kicker{font-size:12px;font-weight:800;letter-spacing:.085em;text-transform:uppercase;color:#b4eae2}header p:last-child{color:#e3f1f4}nav{display:flex;gap:8px;margin:12px 0}button{font:inherit;font-weight:730;cursor:pointer;color:inherit;touch-action:manipulation}button:focus-visible{outline:3px solid #9a461a;outline-offset:2px}nav button,.choices button,.tray button,.controls button{min-height:46px;padding:7px 10px;border:1px solid #a3bcc4;border-radius:11px;background:#fff}nav button{flex:1;font-size:14px}button[aria-pressed=true],.controls .primary{background:#125d61;color:#fff;border-color:#125d61}h2{font-size:21px;margin:0 0 4px}.panel,.map-card{min-width:0;background:#fff;border:1px solid #cddce1;border-radius:16px;padding:10px}.panel{padding:13px}.layout{display:grid;gap:10px}.map{position:relative;aspect-ratio:360/515;width:100%;max-width:445px;margin:auto;background:#f8fcfd;border-radius:11px;isolation:isolate}.wires{position:absolute;inset:0;width:100%;height:100%}.cord{stroke:#64838d;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.wireless{stroke:#237b78;stroke-dasharray:4 5}.map text{fill:#34515f;font-size:12px;font-weight:750;text-anchor:middle}.spot{position:absolute;transform:translate(-50%,-50%);width:clamp(49px,16.7%,68px);height:clamp(44px,10%,57px);border:1px solid #8faeb8;border-radius:11px;background:#fff;display:grid;place-items:center;padding:0;color:#225e71}.spot.selected{outline:3px solid #146a69;outline-offset:2px}.spot.done{background:#def6ec;border-color:#388776}.spot.empty{border:2px dashed #5a8291;background:#fff;color:#315a6a;font-size:20px}.spot svg,.tray svg{width:41px;height:36px;display:block}.spot img,.tray img{width:46px;height:41px;object-fit:cover;border-radius:6px;display:block;background:#fff}.spot .badge{position:absolute;right:-5px;top:-7px;background:#1c5261;color:#fff;font-size:11px;border-radius:20px;min-width:19px;line-height:19px}.spot.done .badge{background:#14654b}.piece-status{margin:3px 0 7px;padding:6px 8px;border-radius:8px;background:#e3f5ef;color:#14524b;font-size:14px;font-weight:700}.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;margin:8px 2px 0;color:#355261}.line{display:inline-block;width:19px;border-top:2px solid #64838d;vertical-align:middle;margin-right:4px}.line.wifi{border-top:2px dashed #237b78}.choices,.tray{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}.choices button,.tray button{font-size:14px}.tray button{min-width:0;overflow-wrap:anywhere;display:flex;align-items:center;text-align:left;gap:5px}.tray svg{flex:0 0 26px;width:26px;height:25px}.tray img{flex:0 0 28px;width:28px;height:26px}.meter{display:flex;justify-content:space-between;gap:6px;font-size:13px;font-weight:750;color:#205867;margin-bottom:5px}.hint{font-size:14px;color:#35515c}.feedback{border-radius:10px;padding:8px;background:#e9f5f7;margin:8px 0;font-size:14px}.feedback.bad{background:#fff0df;color:#733718}.feedback.good{background:#ddf5e8;color:#155642}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.controls button{font-size:14px}.foot{font-size:13px;color:#425e68;padding:6px}.reference{font-size:12px;color:#4a6571;margin:8px 0 0} .help{margin-top:9px;font-size:14px} .help summary{min-height:36px;cursor:pointer;font-weight:700}.visually{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:345px){.tray button{display:block}.tray svg{float:left;margin-right:3px;width:20px;height:22px}.tray img{float:left;margin-right:3px;width:22px;height:20px}.tray button{font-size:13px;padding-inline:6px}}
 @media(min-width:735px){.layout{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start} main{padding:24px 16px}.map-card{padding:12px}.panel{padding:16px}}
+
+.photo-preview{display:none}
+@media(min-width:1000px){.map{max-width:610px}
+.spot{width:clamp(60px,16.7%,94px);height:clamp(52px,10%,76px)}
+
+body{font-size:19px}
+main{max-width:1220px;padding:34px 28px 40px}
+header{padding:22px 26px}
+h1{font-size:clamp(32px,4vw,46px)}
+h2{font-size:26px}
+.layout{gap:18px}
+.map-card,.panel{padding:18px}
+.meter{font-size:16px}
+.piece-status{font-size:16px;padding:9px 12px}
+.legend{font-size:14px;margin-top:12px}
+nav{gap:10px}
+nav button,.choices button,.tray button,.controls button{min-height:54px;font-size:17px;padding:10px 14px}
+.spot img{width:calc(100% - 8px);height:calc(100% - 8px);min-height:0;object-fit:contain}
+.spot svg{width:50px;height:44px}
+.spot .badge{font-size:13px;min-width:23px;line-height:23px;right:-7px;top:-9px}
+.spot.empty{font-size:24px}
+.choices,.tray{gap:9px;margin-top:12px}
+.tray button{gap:10px;padding-inline:10px}
+.tray img{flex:0 0 66px;width:66px;height:58px;object-fit:contain}
+.photo-preview{display:grid;place-items:center;background:#f8fcfd;border:1px solid #cddce1;border-radius:12px;margin:12px 0;padding:8px}
+.photo-preview img{display:block;width:min(100%,300px);height:180px;object-fit:contain;border-radius:8px}
+.tray svg{flex:0 0 33px;width:33px;height:31px}
+.hint,.feedback,.help{font-size:16px}
+.feedback{padding:10px 12px}
+.controls{margin-top:14px}
+.foot{font-size:15px}
+.reference{font-size:14px}
+.help summary{min-height:44px}
+}
 </style>
 
 <main><header><p class="kicker">Technologie 5e · Fiche 504</p><h1>Mission réseau</h1><p>Reconnais le matériel du collège, puis reconstruis son réseau.</p></header>
@@ -41,6 +75,7 @@ function draw(){const filled=sets[phase],build=phase==='build';
   map.querySelectorAll('button').forEach(x=>x.remove());
   nodes.forEach(([k,x,y,label,qty],i)=>{const done=filled.has(i),empty=build&&!done,b=button('',()=>pick(i));b.className='spot'+(done?' done':'')+(!build&&active===i?' selected':'')+(empty?' empty':'');b.style.left=`${x/3.6}%`;b.style.top=`${y/5.15}%`;b.dataset.slot=i+1;b.setAttribute('aria-label',`${build?'Case':'Élément'} ${i+1}${done?', '+(label||types[k][0])+', correct':''}`);b.innerHTML=empty?`${i+1}`:icon(k)+`<span class="badge">${done?'✓':i+1}</span>`+(qty?`<span aria-hidden="true" style="position:absolute;left:2px;bottom:0;font-size:10px">×${qty}</span>`:'');map.append(b)});
   play.replaceChildren();controls.replaceChildren();
+  if(!build&&active!==null){const preview=document.createElement('div');preview.className='photo-preview';preview.innerHTML=icon(nodes[active][0]);play.append(preview)}
   if(build){const left={};nodes.forEach(([k],i)=>{if(!filled.has(i))left[k]=(left[k]||0)+1});if(filled.size<nodes.length){const tray=document.createElement('div');tray.className='tray';tray.setAttribute('aria-label','Réserve de pièces');['wifi','data','pc','modem','printer','security','tablet','switch','net','router'].forEach(k=>{if(!left[k])return;const b=button('',()=>{piece=k;draw();say(`${types[k][0]} sélectionné. Touche sa case sur le schéma.`);if(matchMedia('(max-width:734px)').matches)$('piece-status').scrollIntoView({block:'start'})});b.innerHTML=icon(k)+`<span>${k==='switch'?'Switch':k==='pc'?'Postes':types[k][0]}${left[k]>1?`<small style="display:block">${left[k]} cases restantes</small>`:''}</span>`;b.setAttribute('aria-pressed',String(piece===k));tray.append(b)});play.append(tray)}}
   else if(active!==null&&!filled.has(active)){const k=nodes[active][0];const prompt=document.createElement('p');prompt.textContent=`Élément ${active+1} : quel est son nom ?`;play.append(prompt);const opts=document.createElement('div');opts.className='choices';const group=k==='switch'?[4,6,8].map(i=>nodes[i][3]):null;const correct=group?nodes[active][3]:types[k][0];const order=group?group.slice(active%3).concat(group.slice(0,active%3)):decoys[k].map(o=>types[o][0]);if(!group)order.splice(active%3,0,correct);order.forEach(option=>opts.append(button(option,()=>{if(option!==correct){say('Essaie encore. '+clue(active),'bad');go(feedback);return}filled.add(active);draw();say((nodes[active][3]||types[k][0])+'. '+types[k][1]+(filled.size===nodes.length?' Les 13 éléments sont trouvés !':''),'good');go(feedback)})));play.append(opts)}
   if(!build){const next=button('Passer à l’assemblage',()=>switchPhase('build'));next.className='primary';controls.append(next)}
